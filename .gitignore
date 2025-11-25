@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+*/.DS_Store
+
+# Credentials
+credentials.txt
+.env
+
+# Invoices
+invoice/*.pdf
+
+# Dev scripts
+testMail.php
+dev/
+tests/
+
+# Composer
+/vendor/
+
+# IDE
+.vscode/
+.idea/
